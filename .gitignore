@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Environment variables & secrets (keep example templates only)
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# Keys & certificates
+*.pem
+*.key
+
+# Logs & OS files
+*.log
+.DS_Store
+
+# Local workspace / browser tool artifacts
+.aistudio/
+.playwright-cli/
